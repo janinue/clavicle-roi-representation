@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "Clavicle ROI Representation"
+type: software
+license: MIT
+repository-code: "https://github.com/janinue/clavicle-roi-representation"
+authors:
+  - family-names: Uedemann
+    given-names: Janin
+    email: janin.uedemann@uni-muenster.de
+    affiliation: "University of Münster"
+preferred-citation:
+  type: conference-paper
+  title: "Evaluating the Effect of ROI Representation for Deep Learning in Forensic Age Assessment"
+  authors:
+    - family-names: Uedemann
+      given-names: Janin
+    - family-names: Gerasimova
+      given-names: Maria
+    - family-names: Krähling
+      given-names: Tobias
+    - family-names: Liebsch
+      given-names: Aaron
+    - family-names: Schulz
+      given-names: Ronald
+    - family-names: Ottow
+      given-names: Christian
+    - family-names: Karch
+      given-names: André
+    - family-names: Schmeling
+      given-names: Andreas
+    - family-names: Linsen
+      given-names: Lars
+  collection-title: "Proceedings of the International Conference on Computer Vision Theory and Applications (VISAPP)"
+  conference:
+    name: "VISAPP 2027"
+  publisher:
+    name: SciTePress
+  year: 2027

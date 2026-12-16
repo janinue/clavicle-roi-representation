@@ -1,0 +1,87 @@
+# ---------------------------------------------------------------
+# Medical image data – never commit CT data
+# ---------------------------------------------------------------
+*.dcm
+*.DCM
+*.ima
+*.IMA
+*.nii
+*.nii.gz
+*.mha
+*.mhd
+*.raw
+*.nrrd
+dicom/
+DICOM/
+nifti/
+data/raw/
+
+# Generated ROIs and segmentations
+rois/
+outputs/
+segmentations/
+
+# Exception: precomputed files used by the alignment code
+# (if they are stored as NIfTI, uncomment the following line)
+# !alignment/data/**
+
+# ---------------------------------------------------------------
+# Model checkpoints and logs
+# ---------------------------------------------------------------
+*.pt
+*.pth
+*.ckpt
+checkpoints/
+runs/
+logs/
+wandb/
+lightning_logs/
+
+# ---------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+.conda/
+
+# Testing / type checking
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ---------------------------------------------------------------
+# Jupyter
+# ---------------------------------------------------------------
+.ipynb_checkpoints/
+
+# ---------------------------------------------------------------
+# Cluster (Slurm)
+# ---------------------------------------------------------------
+slurm-*.out
+*.err
+
+# ---------------------------------------------------------------
+# IDEs and OS files
+# ---------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local configuration / secrets
+.env
+.venv
+*.local.yaml
